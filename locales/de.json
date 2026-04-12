@@ -85,7 +85,7 @@
     "price_filter_high": "Hoher Preis"
   },
   "actions": {
-    "add_to_cart": "In den Warenkorb legen",
+    "add_to_cart": "In den Einkaufswagen",
     "clear_all": "Alles löschen",
     "remove": "Entfernen",
     "view_in_your_space": "In deinem Bereich anzeigen",
@@ -310,7 +310,7 @@
   },
   "products": {
     "product": {
-      "add_to_cart": "In den Warenkorb legen",
+      "add_to_cart": "In den Einkaufswagen",
       "added_to_cart": "Zum Warenkorb hinzugefügt",
       "adding_to_cart": "Wird hinzugefügt...",
       "add_to_cart_error": "Fehler beim Hinzufügen zum Warenkorb",
