@@ -1,0 +1,28 @@
+media-gallery slideshow-component {
+  max-width: 566px;
+  max-height: 480px;
+}
+.slideshow-controls__thumbnails .slideshow-controls__thumbnail {
+  width: 100px;
+}
+.product-details {
+  align-self: center;
+  /* UI Properties */
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 20px #00000029;
+  border: 1px solid #d5d5d5;
+  border-radius: 5px;
+  padding-right: calc(var(--gap, 0) / 2);
+}
+.product-details .divider {
+  display: none;
+}
+.price-item__group {
+  font-size: 15px;
+  font-weight: var(--font-subheading--weight);
+}
+.add-to-cart-button {
+  padding: 14px 32px; /* oben/unten links/rechts anpassen */
+  font-weight: var(--font-subheading--weight);
+}
+
