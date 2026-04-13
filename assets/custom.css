@@ -74,16 +74,13 @@ slideshow-arrows[position="center"] {
       .product-information__grid--half,
       .product-information--media-none
     ).product-information--media-left {
-    grid-template-columns: 566px 1fr;
+    grid-template-columns: 644px 1fr;
     justify-content: start;
   }
   .product-information .product-information__grid .product-information__media {
     padding-right: 50px !important;
   }
-  /* media-gallery slideshow-component {
-    min-width: 520px;
-    min-height: 480px;
-  } */
+  /* media-gallery slideshow-component {} */
   .product-details {
     margin-top: 0px;
     padding-left: 28px;
