@@ -2,8 +2,19 @@
   width: 100px;
 }
 slideshow-arrows[position="center"] {
+  /* mix-blend-mode: normal; */
+  height: fit-content;
+  top: 100%;
   justify-content: center;
-  align-items:flex-end;
+  align-items: flex-end;
+  padding-left: 120px;
+  z-index: 100;
+}
+slideshow-arrows[position="center"] button {
+  z-index: 100;
+}
+slideshow-arrows[position="center"] svg path {
+  stroke: #000000;
 }
 .group-block-content {
   height: 100%;

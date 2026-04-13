@@ -104,9 +104,11 @@
     {% if show_arrows %}
       {% render 'slideshow-arrows', icon_style: icon_style, icon_shape: icon_shape, arrows_position: arrows_position %}
     {% endif %}
-    {% if slideshow_arrows %}
-      {{ slideshow_arrows }}
-    {% endif %}
+    {% comment %}
+      {% if slideshow_arrows %}
+        {{ slideshow_arrows }}
+      {% endif %}
+    {% endcomment %}
     <slideshow-slides
       tabindex="-1"
       ref="scroller"
@@ -118,6 +120,9 @@
     </slideshow-slides>
   </slideshow-container>
   {{ controls }}
+  {% if slideshow_arrows %}
+    {{ slideshow_arrows }}
+  {% endif %}
 </slideshow-component>
 
 {% render 'slideshow-styles' %}
