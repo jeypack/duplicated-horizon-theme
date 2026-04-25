@@ -3950,8 +3950,8 @@ text-component {
   -webkit-box-orient: vertical;
   overflow: hidden;
   text-overflow: ellipsis;
-  line-clamp: 3;
   -webkit-line-clamp: 3;
+  line-clamp: 3;
 }
 
 /* Product card title truncation - applied on mobile regardless of view */
@@ -3961,8 +3961,8 @@ text-component {
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
-    line-clamp: 3;
     -webkit-line-clamp: 3;
+    line-clamp: 3;
   }
 }
 
